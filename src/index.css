@@ -2,85 +2,124 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
+/* Boutique Gift Shop Design System
+ * Organic, minimalist aesthetic with warm earth tones
+ * All colors in HSL format
+ */
 
 @layer base {
   :root {
-    /* Warm neutral base */
-    --background: 35 25% 97%;
-    --foreground: 25 15% 20%;
+    /* Organic Earth Tone Palette */
+    /* Warm off-white base - cream, ivory, natural linen */
+    --background: 30 40% 98%;
+    --foreground: 25 25% 20%;
 
-    /* Card styling */
-    --card: 0 0% 100%;
-    --card-foreground: 25 15% 20%;
+    /* Card styling - pure white with warmth */
+    --card: 30 30% 99%;
+    --card-foreground: 25 25% 20%;
 
-    --popover: 0 0% 100%;
-    --popover-foreground: 25 15% 20%;
+    --popover: 30 30% 99%;
+    --popover-foreground: 25 25% 20%;
 
-    /* Charcoal/warm black primary */
-    --primary: 25 20% 25%;
-    --primary-foreground: 35 25% 97%;
+    /* Deep clay/charcoal primary - warm, grounded */
+    --primary: 20 15% 28%;
+    --primary-foreground: 30 40% 98%;
 
-    /* Blush pink accent */
-    --secondary: 340 60% 88%;
-    --secondary-foreground: 25 20% 25%;
+    /* Soft clay secondary - warm beige */
+    --secondary: 30 25% 88%;
+    --secondary-foreground: 25 25% 20%;
 
-    /* Soft grey muted */
-    --muted: 30 15% 92%;
-    --muted-foreground: 25 10% 45%;
+    /* Light clay muted - subtle backgrounds */
+    --muted: 35 30% 94%;
+    --muted-foreground: 25 15% 50%;
 
-    /* Rose gold accent */
-    --accent: 15 65% 75%;
-    --accent-foreground: 25 20% 25%;
+    /* Terracotta accent - warm, organic */
+    --accent: 15 45% 65%;
+    --accent-foreground: 25 25% 20%;
 
-    --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 35 25% 97%;
+    /* Wood tone - natural oak/walnut */
+    --wood: 25 35% 55%;
+    --wood-light: 30 40% 75%;
+    --wood-dark: 20 30% 35%;
 
-    /* Subtle borders */
-    --border: 30 20% 88%;
-    --input: 30 20% 90%;
-    --ring: 340 60% 70%;
+    /* Clay tones - terracotta variations */
+    --clay: 15 45% 65%;
+    --clay-light: 20 40% 80%;
+    --clay-dark: 12 50% 50%;
 
-    --radius: 0.75rem;
+    /* Cream tones - off-white variations */
+    --cream: 35 35% 92%;
+    --cream-light: 40 40% 96%;
+    --cream-dark: 30 30% 85%;
 
-    /* Custom design tokens */
-    --gradient-warm: linear-gradient(135deg, hsl(35 25% 97%), hsl(340 60% 95%));
-    --gradient-accent: linear-gradient(135deg, hsl(340 60% 88%), hsl(15 65% 80%));
-    --shadow-soft: 0 4px 20px -4px hsl(25 20% 25% / 0.08);
-    --shadow-hover: 0 8px 30px -6px hsl(340 60% 70% / 0.2);
-    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 30 40% 98%;
+
+    /* Organic borders - very subtle */
+    --border: 30 20% 90%;
+    --input: 30 25% 92%;
+    --ring: 15 45% 65%;
+
+    /* Softer radius for organic feel */
+    --radius: 0.5rem;
+
+    /* Premium Design Tokens */
+    --gradient-warm: linear-gradient(135deg, hsl(30 40% 98%) 0%, hsl(35 35% 95%) 100%);
+    --gradient-clay: linear-gradient(135deg, hsl(20 40% 80%) 0%, hsl(15 45% 70%) 100%);
+    --gradient-wood: linear-gradient(135deg, hsl(30 40% 75%) 0%, hsl(25 35% 60%) 100%);
+    --gradient-organic: linear-gradient(135deg, hsl(35 35% 92%) 0%, hsl(20 40% 88%) 50%, hsl(30 40% 90%) 100%);
+    
+    /* Soft, natural shadows */
+    --shadow-soft: 0 2px 16px -4px hsl(25 20% 25% / 0.06);
+    --shadow-medium: 0 4px 24px -6px hsl(25 20% 25% / 0.1);
+    --shadow-hover: 0 8px 32px -8px hsl(25 20% 25% / 0.12);
+    --shadow-premium: 0 12px 48px -12px hsl(25 20% 25% / 0.15);
+    
+    /* Organic transitions - smooth, natural timing */
+    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    --transition-organic: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    
+    /* Texture overlays */
+    --texture-grain: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
   }
 
   .dark {
-    --background: 25 15% 12%;
-    --foreground: 35 25% 95%;
+    --background: 20 20% 10%;
+    --foreground: 30 30% 95%;
 
-    --card: 25 15% 15%;
-    --card-foreground: 35 25% 95%;
+    --card: 20 18% 12%;
+    --card-foreground: 30 30% 95%;
 
-    --popover: 25 15% 15%;
-    --popover-foreground: 35 25% 95%;
+    --popover: 20 18% 12%;
+    --popover-foreground: 30 30% 95%;
 
-    --primary: 35 25% 95%;
-    --primary-foreground: 25 20% 25%;
+    --primary: 30 30% 90%;
+    --primary-foreground: 20 20% 15%;
 
-    --secondary: 340 50% 35%;
-    --secondary-foreground: 35 25% 95%;
+    --secondary: 25 20% 25%;
+    --secondary-foreground: 30 30% 95%;
 
-    --muted: 25 10% 20%;
-    --muted-foreground: 30 10% 60%;
+    --muted: 20 15% 18%;
+    --muted-foreground: 30 15% 60%;
 
-    --accent: 15 55% 45%;
-    --accent-foreground: 35 25% 95%;
+    --accent: 15 50% 55%;
+    --accent-foreground: 30 30% 95%;
 
-    --destructive: 0 62.8% 30.6%;
-    --destructive-foreground: 35 25% 95%;
+    --wood: 25 30% 45%;
+    --wood-light: 30 35% 60%;
+    --wood-dark: 20 25% 30%;
 
-    --border: 25 15% 22%;
-    --input: 25 15% 22%;
-    --ring: 340 50% 50%;
+    --clay: 15 45% 55%;
+    --clay-light: 20 40% 65%;
+    --clay-dark: 12 50% 40%;
+
+    --destructive: 0 65% 50%;
+    --destructive-foreground: 30 30% 95%;
+
+    --border: 20 15% 20%;
+    --input: 20 15% 22%;
+    --ring: 15 50% 55%;
   }
 }
 
@@ -90,6 +129,125 @@ All colors MUST be HSL.
   }
 
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "kern" 1, "liga" 1;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Organic scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: hsl(var(--muted));
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: hsl(var(--clay));
+    border-radius: 5px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--clay-dark));
+  }
+}
+
+@layer components {
+  /* Premium button styles */
+  .btn-premium {
+    @apply relative overflow-hidden transition-all duration-500;
+    @apply before:absolute before:inset-0 before:bg-gradient-to-r before:from-transparent before:via-white/10 before:to-transparent;
+    @apply before:translate-x-[-200%] hover:before:translate-x-[200%] before:transition-transform before:duration-700;
+  }
+
+  /* Organic card hover effect */
+  .card-organic {
+    @apply transition-all duration-500 hover:shadow-hover;
+    @apply hover:-translate-y-1;
+  }
+
+  /* Texture overlay */
+  .texture-grain {
+    position: relative;
+  }
+
+  .texture-grain::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: var(--texture-grain);
+    opacity: 0.4;
+    pointer-events: none;
+  }
+
+  /* Premium heading styles */
+  .heading-premium {
+    @apply font-serif tracking-tight;
+    letter-spacing: -0.02em;
+  }
+
+  /* Organic divider */
+  .divider-organic {
+    @apply h-px bg-gradient-to-r from-transparent via-border to-transparent;
+  }
+}
+
+@layer utilities {
+  /* Animation utilities */
+  .animate-fade-in-up {
+    animation: fadeInUp 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+  }
+
+  .animate-fade-in-slow {
+    animation: fadeIn 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+  }
+
+  .animate-scale-in-slow {
+    animation: scaleIn 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+
+  @keyframes scaleIn {
+    from {
+      opacity: 0;
+      transform: scale(0.9);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  /* Gradient text */
+  .text-gradient-clay {
+    @apply bg-gradient-to-r from-clay via-clay-dark to-wood bg-clip-text text-transparent;
+  }
+
+  /* Glass morphism */
+  .glass-organic {
+    @apply backdrop-blur-md bg-background/80 border border-border/50;
   }
 }

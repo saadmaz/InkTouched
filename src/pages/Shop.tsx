@@ -1,6 +1,8 @@
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import ProductCard from "@/components/ProductCard";
+import { Button } from "@/components/ui/button";
+import { Link } from "react-router-dom";
 import productFrame from "@/assets/product-frame.jpg";
 import productTote from "@/assets/product-tote.jpg";
 import productBookmark from "@/assets/product-bookmark.jpg";
@@ -73,25 +75,25 @@ const Shop = () => {
       <Navbar />
 
       {/* Header */}
-      <section className="py-16 px-4 bg-gradient-warm">
+      <section className="py-20 md:py-30 px-4 bg-gradient-warm">
         <div className="container mx-auto text-center animate-fade-in">
-          <h1 className="font-serif text-4xl md:text-5xl font-bold text-primary mb-4">
-            Our Products
+          <h1 className="font-serif text-5xl md:text-6xl font-semibold text-primary mb-6 tracking-tight">
+            Our Collections
           </h1>
-          <p className="font-sans text-lg text-muted-foreground max-w-2xl mx-auto">
-            Explore our collection of handcrafted personalized gifts
+          <p className="font-body text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed">
+            Explore our curated selection of handcrafted, personalized gifts. Each piece is made with care and intention.
           </p>
         </div>
       </section>
 
       {/* Categories Filter */}
-      <section className="py-8 px-4 border-b border-border">
+      <section className="py-10 px-4 border-b border-border/50 bg-background sticky top-20 md:top-24 z-40 backdrop-blur-md">
         <div className="container mx-auto">
-          <div className="flex flex-wrap justify-center gap-3">
+          <div className="flex flex-wrap justify-center gap-4">
             {categories.map((category) => (
               <button
                 key={category}
-                className="px-6 py-2 rounded-full font-sans text-sm font-medium border border-border hover:border-accent hover:text-accent transition-colors"
+                className="px-6 py-3 rounded-full font-sans text-sm font-medium border border-border/60 hover:border-clay hover:text-clay hover:bg-clay/5 transition-all duration-300 tracking-wide"
               >
                 {category}
               </button>
@@ -101,11 +103,11 @@ const Shop = () => {
       </section>
 
       {/* Products Grid */}
-      <section className="py-16 px-4">
-        <div className="container mx-auto">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
+      <section className="py-20 md:py-30 px-4">
+        <div className="container mx-auto max-w-7xl">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12">
             {products.map((product, index) => (
-              <div key={product.slug} className="animate-scale-in" style={{ animationDelay: `${index * 50}ms` }}>
+              <div key={product.slug} className="animate-scale-in-slow" style={{ animationDelay: `${index * 80}ms` }}>
                 <ProductCard {...product} />
               </div>
             ))}
@@ -113,21 +115,20 @@ const Shop = () => {
         </div>
       </section>
 
-      {/* Info Section */}
-      <section className="py-16 px-4 bg-muted/30">
+      {/* Custom Order CTA */}
+      <section className="py-20 md:py-30 px-4 bg-cream/30">
         <div className="container mx-auto max-w-3xl text-center">
-          <h2 className="font-serif text-3xl font-bold text-primary mb-4">
+          <h2 className="font-serif text-4xl md:text-5xl font-semibold text-primary mb-6 tracking-tight">
             Can't Find What You're Looking For?
           </h2>
-          <p className="font-sans text-muted-foreground mb-6">
-            We specialize in custom orders! Share your vision with us and we'll create something uniquely yours.
+          <p className="font-body text-lg text-muted-foreground mb-10 leading-relaxed">
+            We specialize in custom creations. Share your vision with us, and we'll craft something uniquely yours—a gift that truly speaks from the heart.
           </p>
-          <a
-            href="/custom-orders"
-            className="inline-block px-8 py-3 bg-primary text-primary-foreground rounded-lg hover:bg-primary/90 transition-colors shadow-soft"
-          >
-            Request Custom Order
-          </a>
+          <Link to="/custom-orders">
+            <Button size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90 shadow-medium hover:shadow-hover transition-all duration-300 px-12 py-7 text-lg tracking-wide">
+              Request Custom Order
+            </Button>
+          </Link>
         </div>
       </section>
 
@@ -137,3 +138,4 @@ const Shop = () => {
 };
 
 export default Shop;
+
