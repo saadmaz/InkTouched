@@ -47,21 +47,17 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
-        // Organic color palette
-        wood: {
-          DEFAULT: "hsl(var(--wood))",
-          light: "hsl(var(--wood-light))",
-          dark: "hsl(var(--wood-dark))",
+        // Modern Luxury Palette
+        navy: {
+          DEFAULT: "hsl(var(--navy))",
+          light: "hsl(var(--navy-light))",
+          dark: "hsl(var(--navy-dark))",
+          muted: "hsl(var(--navy-muted))",
         },
-        clay: {
-          DEFAULT: "hsl(var(--clay))",
-          light: "hsl(var(--clay-light))",
-          dark: "hsl(var(--clay-dark))",
-        },
-        cream: {
-          DEFAULT: "hsl(var(--cream))",
-          light: "hsl(var(--cream-light))",
-          dark: "hsl(var(--cream-dark))",
+        silver: {
+          DEFAULT: "hsl(var(--silver))",
+          light: "hsl(var(--silver-light))",
+          dark: "hsl(var(--silver-dark))",
         },
       },
       borderRadius: {
@@ -70,22 +66,24 @@ export default {
         sm: "calc(var(--radius) - 4px)",
       },
       fontFamily: {
-        'serif': ['Cormorant Garamond', 'Lora', 'Georgia', 'serif'],
-        'script': ['Italiana', 'cursive'],
+        'serif': ['Playfair Display', 'Georgia', 'serif'],
+        'display': ['Playfair Display', 'Georgia', 'serif'],
         'sans': ['Inter', 'system-ui', 'sans-serif'],
-        'body': ['Lora', 'Georgia', 'serif'],
+        'body': ['Inter', 'system-ui', 'sans-serif'],
+        // Legacy aliases kept for unused pages
+        'script': ['Playfair Display', 'Georgia', 'serif'],
       },
       backgroundImage: {
-        'gradient-warm': 'var(--gradient-warm)',
-        'gradient-clay': 'var(--gradient-clay)',
-        'gradient-wood': 'var(--gradient-wood)',
-        'gradient-organic': 'var(--gradient-organic)',
+        'gradient-navy': 'var(--gradient-navy)',
+        'gradient-silver': 'var(--gradient-silver)',
+        'gradient-hero': 'var(--gradient-hero)',
       },
       boxShadow: {
         'soft': 'var(--shadow-soft)',
         'medium': 'var(--shadow-medium)',
         'hover': 'var(--shadow-hover)',
         'premium': 'var(--shadow-premium)',
+        'navy': 'var(--shadow-navy)',
       },
       spacing: {
         '18': '4.5rem',
@@ -94,14 +92,12 @@ export default {
         '30': '7.5rem',
       },
       letterSpacing: {
-        'tighter': '-0.04em',
-        'wide': '0.02em',
-        'wider': '0.04em',
-        'widest': '0.08em',
-      },
-      lineHeight: {
-        'relaxed': '1.75',
-        'loose': '2',
+        'tightest': '-0.04em',
+        'tighter': '-0.03em',
+        'tight': '-0.02em',
+        'wide': '0.05em',
+        'wider': '0.1em',
+        'widest': '0.2em',
       },
       keyframes: {
         "accordion-down": {
@@ -117,37 +113,51 @@ export default {
           "100%": { opacity: "1", transform: "translateY(0)" }
         },
         "fade-in-up": {
-          "0%": { opacity: "0", transform: "translateY(30px)" },
+          "0%": { opacity: "0", transform: "translateY(28px)" },
           "100%": { opacity: "1", transform: "translateY(0)" }
         },
         "scale-in": {
-          "0%": { transform: "scale(0.95)", opacity: "0" },
+          "0%": { transform: "scale(0.93)", opacity: "0" },
           "100%": { transform: "scale(1)", opacity: "1" }
         },
         "slide-in-right": {
           "0%": { transform: "translateX(100%)", opacity: "0" },
           "100%": { transform: "translateX(0)", opacity: "1" }
         },
+        "slide-out-right": {
+          "0%": { transform: "translateX(0)", opacity: "1" },
+          "100%": { transform: "translateX(100%)", opacity: "0" }
+        },
         "float": {
           "0%, 100%": { transform: "translateY(0)" },
-          "50%": { transform: "translateY(-10px)" }
+          "50%": { transform: "translateY(-12px)" }
         },
+        "arrow-slide": {
+          "0%, 100%": { transform: "translateX(0)" },
+          "50%": { transform: "translateX(5px)" }
+        },
+        "shimmer": {
+          "0%": { backgroundPosition: "-200% center" },
+          "100%": { backgroundPosition: "200% center" }
+        }
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
         "accordion-up": "accordion-up 0.2s ease-out",
-        "fade-in": "fade-in 0.6s ease-out",
-        "fade-in-up": "fade-in-up 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
-        "scale-in": "scale-in 0.4s ease-out",
-        "slide-in-right": "slide-in-right 0.5s ease-out",
+        "fade-in": "fade-in 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94) both",
+        "fade-in-up": "fade-in-up 0.9s cubic-bezier(0.25, 0.46, 0.45, 0.94) both",
+        "scale-in": "scale-in 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both",
+        "slide-in-right": "slide-in-right 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94) both",
+        "slide-out-right": "slide-out-right 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94) both",
         "float": "float 3s ease-in-out infinite",
+        "arrow-slide": "arrow-slide 1.5s ease-in-out infinite",
+        "shimmer": "shimmer 2.5s linear infinite",
       },
       transitionTimingFunction: {
-        'organic': 'cubic-bezier(0.25, 0.46, 0.45, 0.94)',
-        'bounce': 'cubic-bezier(0.34, 1.56, 0.64, 1)',
+        'luxury': 'cubic-bezier(0.25, 0.46, 0.45, 0.94)',
+        'bounce-soft': 'cubic-bezier(0.34, 1.56, 0.64, 1)',
       },
     },
   },
   plugins: [require("tailwindcss-animate")],
 } satisfies Config;
-

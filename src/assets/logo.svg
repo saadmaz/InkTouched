@@ -1,0 +1,28 @@
+<svg viewBox="0 0 420 420" xmlns="http://www.w3.org/2000/svg" fill="none">
+  <!-- INK TOUCHED stacked serif text -->
+  <text x="60" y="135" font-family="'Playfair Display', 'Didot', 'Bodoni MT', 'Times New Roman', serif" font-size="92" font-weight="400" fill="#0D2446" letter-spacing="-1">INK</text>
+  <text x="60" y="240" font-family="'Playfair Display', 'Didot', 'Bodoni MT', 'Times New Roman', serif" font-size="92" font-weight="400" fill="#0D2446" letter-spacing="-1">TOU</text>
+  <text x="60" y="345" font-family="'Playfair Display', 'Didot', 'Bodoni MT', 'Times New Roman', serif" font-size="92" font-weight="400" fill="#0D2446" letter-spacing="-1">CHD</text>
+
+  <!-- Gift box illustration (hand-drawn style) -->
+  <!-- Box body -->
+  <rect x="305" y="295" width="110" height="85" rx="3" ry="3" stroke="#0D2446" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Box lid -->
+  <rect x="298" y="275" width="124" height="26" rx="3" ry="3" stroke="#0D2446" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Ribbon vertical on box body -->
+  <line x1="360" y1="301" x2="360" y2="380" stroke="#0D2446" stroke-width="2" stroke-linecap="round"/>
+  <!-- Ribbon horizontal on lid -->
+  <line x1="298" y1="288" x2="422" y2="288" stroke="#0D2446" stroke-width="2" stroke-linecap="round"/>
+  <!-- Bow left loop -->
+  <path d="M360 275 C345 252 318 248 320 260 C322 272 348 272 360 275" stroke="#0D2446" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Bow right loop -->
+  <path d="M360 275 C375 252 402 248 400 260 C398 272 372 272 360 275" stroke="#0D2446" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Bow center knot -->
+  <circle cx="360" cy="275" r="4" stroke="#0D2446" stroke-width="2" fill="none"/>
+
+  <!-- Divider line -->
+  <line x1="60" y1="370" x2="422" y2="370" stroke="#0D2446" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- EST. 2019 -->
+  <text x="295" y="395" font-family="'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="300" fill="#9AA4AF" letter-spacing="2">EST. 2019</text>
+</svg>

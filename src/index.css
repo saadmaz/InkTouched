@@ -2,124 +2,101 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Boutique Gift Shop Design System
- * Organic, minimalist aesthetic with warm earth tones
- * All colors in HSL format
- */
+/* ===========================================
+   InkTouched — Modern Luxury Design System
+   Palette: Deep Navy · Refined Silver · White
+   =========================================== */
 
 @layer base {
   :root {
-    /* Organic Earth Tone Palette */
-    /* Warm off-white base - cream, ivory, natural linen */
-    --background: 30 40% 98%;
-    --foreground: 25 25% 20%;
+    /* Base — Bright White */
+    --background: 0 0% 100%;
+    --foreground: 220 30% 12%;
 
-    /* Card styling - pure white with warmth */
-    --card: 30 30% 99%;
-    --card-foreground: 25 25% 20%;
+    /* Cards */
+    --card: 0 0% 100%;
+    --card-foreground: 220 30% 12%;
 
-    --popover: 30 30% 99%;
-    --popover-foreground: 25 25% 20%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 30% 12%;
 
-    /* Deep clay/charcoal primary - warm, grounded */
-    --primary: 20 15% 28%;
-    --primary-foreground: 30 40% 98%;
+    /* Primary — Deep Navy Blue #0D2446 */
+    --primary: 220 80% 16%;
+    --primary-foreground: 0 0% 100%;
 
-    /* Soft clay secondary - warm beige */
-    --secondary: 30 25% 88%;
-    --secondary-foreground: 25 25% 20%;
+    /* Secondary — Refined Silver */
+    --secondary: 210 16% 85%;
+    --secondary-foreground: 220 30% 12%;
 
-    /* Light clay muted - subtle backgrounds */
-    --muted: 35 30% 94%;
-    --muted-foreground: 25 15% 50%;
+    /* Muted */
+    --muted: 210 20% 96%;
+    --muted-foreground: 220 15% 50%;
 
-    /* Terracotta accent - warm, organic */
-    --accent: 15 45% 65%;
-    --accent-foreground: 25 25% 20%;
+    /* Accent — Silver tint */
+    --accent: 210 16% 85%;
+    --accent-foreground: 220 80% 16%;
 
-    /* Wood tone - natural oak/walnut */
-    --wood: 25 35% 55%;
-    --wood-light: 30 40% 75%;
-    --wood-dark: 20 30% 35%;
+    /* Navy tones */
+    --navy: 220 80% 16%;
+    --navy-light: 220 60% 28%;
+    --navy-dark: 220 90% 10%;
+    --navy-muted: 220 40% 94%;
 
-    /* Clay tones - terracotta variations */
-    --clay: 15 45% 65%;
-    --clay-light: 20 40% 80%;
-    --clay-dark: 12 50% 50%;
+    /* Silver tones */
+    --silver: 210 16% 85%;
+    --silver-light: 210 20% 94%;
+    --silver-dark: 210 14% 70%;
 
-    /* Cream tones - off-white variations */
-    --cream: 35 35% 92%;
-    --cream-light: 40 40% 96%;
-    --cream-dark: 30 30% 85%;
-
+    /* State */
     --destructive: 0 70% 55%;
-    --destructive-foreground: 30 40% 98%;
+    --destructive-foreground: 0 0% 100%;
 
-    /* Organic borders - very subtle */
-    --border: 30 20% 90%;
-    --input: 30 25% 92%;
-    --ring: 15 45% 65%;
+    /* Borders — very subtle silver */
+    --border: 210 16% 88%;
+    --input: 210 16% 91%;
+    --ring: 220 80% 16%;
 
-    /* Softer radius for organic feel */
-    --radius: 0.5rem;
+    /* Radius — clean modern */
+    --radius: 0.375rem;
 
-    /* Premium Design Tokens */
-    --gradient-warm: linear-gradient(135deg, hsl(30 40% 98%) 0%, hsl(35 35% 95%) 100%);
-    --gradient-clay: linear-gradient(135deg, hsl(20 40% 80%) 0%, hsl(15 45% 70%) 100%);
-    --gradient-wood: linear-gradient(135deg, hsl(30 40% 75%) 0%, hsl(25 35% 60%) 100%);
-    --gradient-organic: linear-gradient(135deg, hsl(35 35% 92%) 0%, hsl(20 40% 88%) 50%, hsl(30 40% 90%) 100%);
-    
-    /* Soft, natural shadows */
-    --shadow-soft: 0 2px 16px -4px hsl(25 20% 25% / 0.06);
-    --shadow-medium: 0 4px 24px -6px hsl(25 20% 25% / 0.1);
-    --shadow-hover: 0 8px 32px -8px hsl(25 20% 25% / 0.12);
-    --shadow-premium: 0 12px 48px -12px hsl(25 20% 25% / 0.15);
-    
-    /* Organic transitions - smooth, natural timing */
+    /* Premium Gradients */
+    --gradient-navy: linear-gradient(135deg, hsl(220 80% 16%) 0%, hsl(220 60% 26%) 100%);
+    --gradient-silver: linear-gradient(135deg, hsl(210 20% 96%) 0%, hsl(210 16% 88%) 100%);
+    --gradient-hero: linear-gradient(to bottom, rgba(13, 36, 70, 0.35) 0%, rgba(13, 36, 70, 0.65) 100%);
+
+    /* Premium Shadows */
+    --shadow-soft: 0 2px 20px -4px hsl(220 80% 16% / 0.06);
+    --shadow-medium: 0 4px 30px -6px hsl(220 80% 16% / 0.10);
+    --shadow-hover: 0 12px 40px -8px hsl(220 80% 16% / 0.16);
+    --shadow-premium: 0 20px 60px -12px hsl(220 80% 16% / 0.20);
+    --shadow-navy: 0 8px 32px -6px hsl(220 80% 16% / 0.30);
+
+    /* Transitions */
     --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
     --transition-bounce: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
     --transition-organic: all 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-    
-    /* Texture overlays */
-    --texture-grain: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
   }
 
   .dark {
-    --background: 20 20% 10%;
-    --foreground: 30 30% 95%;
-
-    --card: 20 18% 12%;
-    --card-foreground: 30 30% 95%;
-
-    --popover: 20 18% 12%;
-    --popover-foreground: 30 30% 95%;
-
-    --primary: 30 30% 90%;
-    --primary-foreground: 20 20% 15%;
-
-    --secondary: 25 20% 25%;
-    --secondary-foreground: 30 30% 95%;
-
-    --muted: 20 15% 18%;
-    --muted-foreground: 30 15% 60%;
-
-    --accent: 15 50% 55%;
-    --accent-foreground: 30 30% 95%;
-
-    --wood: 25 30% 45%;
-    --wood-light: 30 35% 60%;
-    --wood-dark: 20 25% 30%;
-
-    --clay: 15 45% 55%;
-    --clay-light: 20 40% 65%;
-    --clay-dark: 12 50% 40%;
-
+    --background: 220 40% 8%;
+    --foreground: 210 20% 95%;
+    --card: 220 35% 11%;
+    --card-foreground: 210 20% 95%;
+    --popover: 220 35% 11%;
+    --popover-foreground: 210 20% 95%;
+    --primary: 210 16% 85%;
+    --primary-foreground: 220 80% 16%;
+    --secondary: 220 30% 20%;
+    --secondary-foreground: 210 20% 95%;
+    --muted: 220 25% 15%;
+    --muted-foreground: 210 15% 60%;
+    --accent: 220 30% 20%;
+    --accent-foreground: 210 20% 95%;
     --destructive: 0 65% 50%;
-    --destructive-foreground: 30 30% 95%;
-
-    --border: 20 15% 20%;
-    --input: 20 15% 22%;
-    --ring: 15 50% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 25% 20%;
+    --input: 220 25% 22%;
+    --ring: 210 16% 85%;
   }
 }
 
@@ -130,124 +107,310 @@
 
   body {
     @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
     font-feature-settings: "kern" 1, "liga" 1;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
 
-  /* Organic scrollbar styling */
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  /* Premium scrollbar */
   ::-webkit-scrollbar {
-    width: 10px;
-    height: 10px;
+    width: 8px;
   }
 
   ::-webkit-scrollbar-track {
-    background: hsl(var(--muted));
+    background: hsl(var(--silver-light));
   }
 
   ::-webkit-scrollbar-thumb {
-    background: hsl(var(--clay));
-    border-radius: 5px;
+    background: hsl(var(--silver-dark));
+    border-radius: 4px;
   }
 
   ::-webkit-scrollbar-thumb:hover {
-    background: hsl(var(--clay-dark));
+    background: hsl(var(--navy-light));
   }
 }
 
 @layer components {
-  /* Premium button styles */
-  .btn-premium {
-    @apply relative overflow-hidden transition-all duration-500;
-    @apply before:absolute before:inset-0 before:bg-gradient-to-r before:from-transparent before:via-white/10 before:to-transparent;
-    @apply before:translate-x-[-200%] hover:before:translate-x-[200%] before:transition-transform before:duration-700;
+
+  /* Glassmorphism — white context */
+  .glass-white {
+    @apply backdrop-blur-xl bg-white/80 border border-white/30;
   }
 
-  /* Organic card hover effect */
-  .card-organic {
-    @apply transition-all duration-500 hover:shadow-hover;
-    @apply hover:-translate-y-1;
+  /* Glassmorphism — navy context */
+  .glass-navy {
+    @apply backdrop-blur-xl bg-navy/70 border border-white/10;
   }
 
-  /* Texture overlay */
-  .texture-grain {
-    position: relative;
+  /* Radial dot pattern texture */
+  .dot-pattern {
+    background-image: radial-gradient(hsl(220 80% 16% / 0.07) 1px, transparent 1px);
+    background-size: 24px 24px;
   }
 
-  .texture-grain::before {
+  /* Luxury card */
+  .card-luxury {
+    @apply bg-white border border-silver/60 shadow-soft transition-all duration-500;
+    @apply hover:shadow-hover hover:-translate-y-1;
+  }
+
+  /* Premium heading */
+  .heading-luxury {
+    font-family: 'Playfair Display', Georgia, serif;
+    letter-spacing: -0.03em;
+  }
+
+  /* Animated underline link */
+  .link-underline {
+    @apply relative;
+  }
+
+  .link-underline::after {
     content: '';
-    position: absolute;
-    inset: 0;
-    background-image: var(--texture-grain);
-    opacity: 0.4;
-    pointer-events: none;
+    @apply absolute bottom-0 left-0 h-px bg-current w-0 transition-all duration-300;
   }
 
-  /* Premium heading styles */
-  .heading-premium {
-    @apply font-serif tracking-tight;
-    letter-spacing: -0.02em;
+  .link-underline:hover::after {
+    @apply w-full;
   }
 
-  /* Organic divider */
-  .divider-organic {
-    @apply h-px bg-gradient-to-r from-transparent via-border to-transparent;
+  /* Navy button shine effect */
+  .btn-navy {
+    @apply relative overflow-hidden;
+  }
+
+  .btn-navy::after {
+    content: '';
+    @apply absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent;
+    transform: translateX(-200%);
+    transition: transform 0.7s ease;
+  }
+
+  .btn-navy:hover::after {
+    transform: translateX(200%);
+  }
+
+  /* Divider */
+  .divider-luxury {
+    @apply h-px bg-gradient-to-r from-transparent via-silver to-transparent;
+  }
+
+  /* Section label */
+  .section-label {
+    @apply text-xs font-semibold tracking-[0.2em] uppercase text-navy/50;
+    font-family: 'Inter', sans-serif;
   }
 }
 
 @layer utilities {
-  /* Animation utilities */
+
+  /* -------- Animations -------- */
+  .animate-fade-in {
+    animation: fadeIn 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+  }
+
   .animate-fade-in-up {
-    animation: fadeInUp 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+    animation: fadeInUp 0.9s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
   }
 
-  .animate-fade-in-slow {
-    animation: fadeIn 1.2s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+  .animate-fade-in-up-delay-1 {
+    animation: fadeInUp 0.9s 0.15s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
   }
 
-  .animate-scale-in-slow {
-    animation: scaleIn 0.8s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  .animate-fade-in-up-delay-2 {
+    animation: fadeInUp 0.9s 0.30s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
   }
 
-  @keyframes fadeInUp {
-    from {
-      opacity: 0;
-      transform: translateY(30px);
-    }
-    to {
-      opacity: 1;
-      transform: translateY(0);
-    }
+  .animate-fade-in-up-delay-3 {
+    animation: fadeInUp 0.9s 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+  }
+
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .animate-slide-in-right {
+    animation: slideInRight 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+  }
+
+  .animate-shimmer {
+    animation: shimmer 2s linear infinite;
   }
 
   @keyframes fadeIn {
     from {
       opacity: 0;
     }
+
     to {
       opacity: 1;
+    }
+  }
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(28px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
     }
   }
 
   @keyframes scaleIn {
     from {
       opacity: 0;
-      transform: scale(0.9);
+      transform: scale(0.92);
     }
+
     to {
       opacity: 1;
       transform: scale(1);
     }
   }
 
-  /* Gradient text */
-  .text-gradient-clay {
-    @apply bg-gradient-to-r from-clay via-clay-dark to-wood bg-clip-text text-transparent;
+  @keyframes float {
+
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-12px);
+    }
   }
 
-  /* Glass morphism */
-  .glass-organic {
-    @apply backdrop-blur-md bg-background/80 border border-border/50;
+  @keyframes slideInRight {
+    from {
+      opacity: 0;
+      transform: translateX(40px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+
+  @keyframes shimmer {
+    0% {
+      background-position: -200% center;
+    }
+
+    100% {
+      background-position: 200% center;
+    }
+  }
+
+  @keyframes arrowSlide {
+
+    0%,
+    100% {
+      transform: translateX(0);
+    }
+
+    50% {
+      transform: translateX(5px);
+    }
+  }
+
+  .animate-arrow {
+    animation: arrowSlide 1.5s ease-in-out infinite;
+  }
+
+  /* Gradient text */
+  .text-gradient-navy {
+    @apply bg-gradient-to-r from-navy via-navy-light to-navy bg-clip-text text-transparent;
+    background-size: 200% auto;
+  }
+
+  /* Color utilities mapping to CSS vars */
+  .bg-navy {
+    background-color: hsl(var(--navy));
+  }
+
+  .bg-navy-light {
+    background-color: hsl(var(--navy-light));
+  }
+
+  .bg-navy-dark {
+    background-color: hsl(var(--navy-dark));
+  }
+
+  .bg-navy-muted {
+    background-color: hsl(var(--navy-muted));
+  }
+
+  .bg-silver {
+    background-color: hsl(var(--silver));
+  }
+
+  .bg-silver-light {
+    background-color: hsl(var(--silver-light));
+  }
+
+  .text-navy {
+    color: hsl(var(--navy));
+  }
+
+  .text-navy-light {
+    color: hsl(var(--navy-light));
+  }
+
+  .text-silver {
+    color: hsl(var(--silver));
+  }
+
+  .text-silver-dark {
+    color: hsl(var(--silver-dark));
+  }
+
+  .border-navy {
+    border-color: hsl(var(--navy));
+  }
+
+  .border-silver {
+    border-color: hsl(var(--silver));
+  }
+
+  .border-silver-dark {
+    border-color: hsl(var(--silver-dark));
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-medium {
+    box-shadow: var(--shadow-medium);
+  }
+
+  .shadow-hover {
+    box-shadow: var(--shadow-hover);
+  }
+
+  .shadow-premium {
+    box-shadow: var(--shadow-premium);
+  }
+
+  .shadow-navy {
+    box-shadow: var(--shadow-navy);
   }
 }
