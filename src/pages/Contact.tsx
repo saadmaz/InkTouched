@@ -9,7 +9,7 @@ const contactCards = [
     icon: Mail,
     title: "Email Us",
     sub: "For general inquiries and custom orders",
-    value: "hello@inktouched.com",
+    value: "inktouched@gmail.com",
     external: false,
   },
   {
