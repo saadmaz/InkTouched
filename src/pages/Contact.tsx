@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 
 const contactCards = [
   {
-    href: "mailto:hello@inktouched.com",
+    href: "mailto:inktouched@gmail.com",
     icon: Mail,
     title: "Email Us",
     sub: "For general inquiries and custom orders",
